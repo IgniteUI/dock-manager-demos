@@ -36,7 +36,7 @@ igc-chat::part(message-item) {
 }
 
 igc-chat::part(message-container) {
-	--igc-chat-sent-message-start-margin: 0;
+	--ig-chat-sent-message-start-margin: 0;
 	
 	padding-block: 0;
 	padding-inline-end: rem(24px);
