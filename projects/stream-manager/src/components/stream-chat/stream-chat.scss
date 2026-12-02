@@ -1,20 +1,29 @@
 @use 'igniteui-theming' as *;
+@use 'igniteui-theming/sass/themes/schemas' as schemas;
 
 :host {
 	overflow: hidden;
 	position: relative;
-	--ig-button-background: var(--sm-light-purple);
+	
+	@include tokens(contained-button-theme(
+		$schema: schemas.$dark-bootstrap-schema,
+		$background: var(--sm-light-purple),
+		$foreground: var(--ig-primary-500-contrast)
+	));
 	
 	
 	igc-chat {
 		height: 100%;
 		
 		--background: var(--ig-gray-900-contrast);
-		--chat-input-border: transparent;
-		--ig-textarea-border-color: #{var(--ig-gray-300)};
-		--ig-textarea-placeholder-color: #{var(--ig-gray-300)};
-		--message-background: trasparent;
-		--message-color: #fff;
+		
+		@include tokens(chat-theme(
+			$schema: schemas.$dark-bootstrap-schema,
+			$chat-input-border: transparent,
+			$sent-message-background: transparent,
+			$sent-message-color: #fff,
+			$received-message-color: #fff
+		));
 	}
 }
 
@@ -47,7 +56,7 @@ igc-chat::part(message-container) {
 	}
 }
 
-igc-chat::part(input-area-container) {
+igc-chat::part(input-area) {
 	margin: 0;
 	padding-block: 0;
 	padding-inline: rem(24px);
@@ -58,6 +67,17 @@ igc-chat::part(input-area-container) {
 }
 
 igc-chat::part(text-input) {
-	--textarea-height: #{rem(38px)}
+	--ig-size: 2;
+	--ig-body-1-line-height: #{rem(20px)};
+	--ig-spacing-inline-medium: 1.2;
+	
+	@include tokens(input-group-theme(
+		$schema: schemas.$dark-bootstrap-schema,
+		$border-color: var(--ig-gray-300),
+		$placeholder-color: var(--ig-gray-300),
+		$idle-text-color: var(--ig-gray-900),
+		$filled-text-color: var(--ig-gray-900),
+		$focused-text-color: var(--ig-gray-900)
+	));
 }
 
