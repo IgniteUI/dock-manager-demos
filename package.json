@@ -21,12 +21,12 @@
     "@igniteui/material-icons-extended": "^3.1.0",
     "@vaadin/router": "^2.0.0",
     "concurrently": "^9.2.0",
-    "igniteui-theming": "v20.0.0",
-    "igniteui-webcomponents": "6.3.1",
-    "lit": "3.2.1",
-    "sass": "^1.89.2",
-    "marked": "^16.3.0",
-    "marked-shiki": "^1.2.1"
+    "igniteui-theming": "30.4.0",
+    "igniteui-webcomponents": "7.5.0",
+    "lit": "3.3.3",
+    "marked": "^18.0.0",
+    "marked-shiki": "^1.2.1",
+    "sass": "^1.89.2"
   },
   "devDependencies": {
     "@types/node": "^24.1.0",

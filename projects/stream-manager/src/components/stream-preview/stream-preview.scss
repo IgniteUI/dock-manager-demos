@@ -1,4 +1,5 @@
 @use 'igniteui-theming' as *;
+@use 'igniteui-theming/sass/themes/schemas' as schemas;
 @use '../../styles/animations' as *;
 
 :host {
@@ -76,9 +77,15 @@
 	padding-inline: rem(8px);
 	gap: rem(8px);
 	
+	igc-badge {
+		@include tokens(badge-theme(
+			$schema: schemas.$dark-bootstrap-schema,
+			$size: rem(8px)
+		));
+	}
 	
-	::part(base) {
-		--size: #{rem(8px)};
+	igc-badge::part(base) {
+		padding-inline: 0;
 	}
 }
 
@@ -170,6 +177,14 @@
 	
 	margin-block-end: rem(4px);
 	padding-block: rem(4px);
+	
+	igc-chip::part(base) {
+		display: flex;
+	}
+	
+	igc-chip::part(content) {
+		padding-inline: 0;
+	}
 }
 
 .sm-stream-preview__genres-text {

@@ -35,7 +35,7 @@ stages:
         displayName: 'Install Node'
         inputs:
           versionSource: 'spec'
-          versionSpec: '20.x'
+          versionSpec: '22.x'
 
       - task: Bash@3
         displayName: 'Create download artifact per sample (Shell)'

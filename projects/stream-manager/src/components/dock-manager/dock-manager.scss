@@ -38,7 +38,7 @@ igc-dockmanager::part(context-menu-item) {
 }
 
 .app-dock-manager {
-	--igc-button-text: var(--ig-gray-500);
+	--igc-button-component-text: var(--ig-gray-500);
 	--igc-dock-background: var(--ig-gray-50);
 	--igc-pane-header-text: var(--ig-gray-500);
 	--igc-pane-header-background: var(--ig-gray-50);

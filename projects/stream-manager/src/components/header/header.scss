@@ -19,6 +19,7 @@ igc-tooltip::part(base) {
 	--border-color: var(--sm-border-color);
 	
 	gap: rem(16px);
+	padding-inline: rem(8px);
 	
 	@media only screen and (max-width: 1000px) {
 		padding-inline: 0;

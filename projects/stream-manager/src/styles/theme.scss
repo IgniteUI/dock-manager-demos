@@ -54,13 +54,13 @@
 	--ig-scrollbar-thumb-background: var(--ig-gray-200);
 	
 	// Dock manager scrollbars
-	--sb-size: #{ig.rem(12px)};
-	--sb-track-bg-color: var(--ig-gray-50);
-	--sb-thumb-bg-color: var(--ig-gray-200);
-	--sb-track-bg-color-hover: var(--ig-gray-50);
-	--sb-thumb-bg-color-hover: var(--ig-gray-200);
-	--sb-thumb-border-radius: #{ig.rem(32px)};
-	--sb-thumb-border-size: #{ig.rem(3px)};
+	--igc-sb-size: #{ig.rem(12px)};
+	--igc-sb-track-bg-color: var(--ig-gray-50);
+	--igc-sb-thumb-bg-color: var(--ig-gray-200);
+	--igc-sb-track-bg-color-hover: var(--ig-gray-50);
+	--igc-sb-thumb-bg-color-hover: var(--ig-gray-200);
+	--igc-sb-thumb-border-radius: #{ig.rem(32px)};
+	--igc-sb-thumb-border-size: #{ig.rem(3px)};
 	
 	
 	// ACTIVITY

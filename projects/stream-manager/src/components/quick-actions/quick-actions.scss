@@ -1,4 +1,5 @@
 @use 'igniteui-theming' as *;
+@use 'igniteui-theming/sass/themes/schemas' as schemas;
 
 :host {
 	igc-switch {
@@ -33,6 +34,11 @@
 		--border-color--hover: var(--ig-gray-200);
 		--navigation-border-color: var(--border-color);
 		--item-background: var(--ig-gray-900-contrast);
+		
+		@include tokens(tabs-theme(
+			$schema: schemas.$dark-bootstrap-schema,
+			$header-background: transparent
+		));
 	}
 	
 	igc-tabs::part(tab-header) {
@@ -51,6 +57,15 @@
 		@media (max-width: 950px) {
 			min-height: revert;
 		}
+	}
+	
+	// Panels don't widen the dialog; it sizes to the tab headers.
+	igc-tab::part(tab-body) {
+		contain: inline-size;
+	}
+	
+	igc-tab:not([selected])::part(tab-body) {
+		display: none;
 	}
 	
 	igc-dialog::part(title) {
