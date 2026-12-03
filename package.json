@@ -20,7 +20,7 @@
   "dependencies": {
     "@igniteui/material-icons-extended": "^3.1.0",
     "@vaadin/router": "^2.0.0",
-    "concurrently": "^9.2.0",
+    "concurrently": "^9.2.5",
     "igniteui-theming": "30.4.0",
     "igniteui-webcomponents": "7.5.0",
     "lit": "3.3.3",
@@ -32,6 +32,6 @@
     "@types/node": "^24.1.0",
     "tsx": "^4.20.4",
     "typescript": "~5.7.2",
-    "vite": "^6.4.1"
+    "vite": "^6.4.5"
   }
 }
