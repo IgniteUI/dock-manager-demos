@@ -21,7 +21,7 @@
     "@igniteui/material-icons-extended": "^3.1.0",
     "@vaadin/router": "^2.0.0",
     "concurrently": "^9.2.0",
-    "igniteui-theming": "30.4.0",
+    "igniteui-theming": "30.4.2",
     "igniteui-webcomponents": "7.5.0",
     "lit": "3.3.3",
     "marked": "^18.0.0",

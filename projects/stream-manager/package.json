@@ -16,7 +16,7 @@
     "@lit-labs/motion": "^1.0.9",
     "dompurify": "^3.4.0",
     "igniteui-dockmanager": "^2.3.0",
-    "igniteui-theming": "30.4.0",
+    "igniteui-theming": "30.4.2",
     "igniteui-webcomponents": "7.5.0",
     "lit": "^3.3.3",
     "marked": "^18.0.0",
